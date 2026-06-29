@@ -1,0 +1,57 @@
+<aside class="sidebar-shell">
+  <div class="sidebar-brand">
+    <div class="brand-mark" aria-hidden="true">
+      <mat-icon>account_balance</mat-icon>
+    </div>
+    <div class="brand-copy">
+      <strong>{{ appName }}</strong>
+      <span>{{ appSubtitle }}</span>
+    </div>
+  </div>
+
+  <mat-nav-list class="sidebar-nav" aria-label="Menu principal">
+    <p class="section-label">Menu</p>
+
+    @for (item of menuItems(); track item.label) {
+      @if (hasChildren(item)) {
+        <div class="menu-group">
+          <div class="menu-group__title">
+            <mat-icon>{{ item.icon }}</mat-icon>
+            <span>{{ item.label }}</span>
+            <mat-icon class="menu-group__chevron">expand_more</mat-icon>
+          </div>
+
+          <div class="menu-group__children">
+            @for (child of item.children ?? []; track child.label) {
+              <a
+                mat-list-item
+                [routerLink]="child.route"
+                routerLinkActive="is-active"
+                (click)="notifyNavigation()"
+              >
+                <mat-icon matListItemIcon>{{ child.icon }}</mat-icon>
+                <span matListItemTitle>{{ child.label }}</span>
+              </a>
+            }
+          </div>
+        </div>
+      } @else {
+        <a
+          mat-list-item
+          [routerLink]="item.route"
+          routerLinkActive="is-active"
+          [routerLinkActiveOptions]="{ exact: true }"
+          (click)="notifyNavigation()"
+        >
+          <mat-icon matListItemIcon>{{ item.icon }}</mat-icon>
+          <span matListItemTitle>{{ item.label }}</span>
+        </a>
+      }
+    }
+  </mat-nav-list>
+
+  <div class="sidebar-footer">
+    <span>Plantilla base</span>
+    <small>v{{ appVersion }} - Angular Material</small>
+  </div>
+</aside>

@@ -1,0 +1,50 @@
+:host {
+  display: block;
+  margin-bottom: 22px;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.page-header__icon {
+  display: grid;
+  width: 46px;
+  height: 46px;
+  place-items: center;
+  color: var(--app-primary);
+  border: 1px solid var(--app-border);
+  border-radius: 8px;
+  background: var(--app-primary-soft);
+}
+
+.page-header__content {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+h1 {
+  margin: 0;
+  color: var(--app-text);
+  font-size: 1.45rem;
+  font-weight: 750;
+  line-height: 1.25;
+}
+
+p {
+  margin: 4px 0 0;
+  color: var(--app-muted);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 640px) {
+  .page-header {
+    align-items: flex-start;
+  }
+
+  h1 {
+    font-size: 1.25rem;
+  }
+}

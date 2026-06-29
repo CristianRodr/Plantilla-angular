@@ -1,0 +1,12 @@
+<app-page-header
+  title="Usuarios"
+  subtitle="Gestion base de usuarios institucionales"
+  icon="group"
+>
+  <button mat-flat-button color="primary" type="button">
+    <mat-icon>person_add</mat-icon>
+    Nuevo usuario
+  </button>
+</app-page-header>
+
+<app-usuarios-table [usuarios]="usuarios()" />

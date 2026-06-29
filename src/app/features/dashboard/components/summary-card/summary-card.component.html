@@ -1,0 +1,19 @@
+<mat-card
+  class="summary-card"
+  [class.summary-card--primary]="tone() === 'primary'"
+  [class.summary-card--success]="tone() === 'success'"
+  [class.summary-card--warning]="tone() === 'warning'"
+  [class.summary-card--danger]="tone() === 'danger'"
+>
+  <mat-card-content>
+    <div class="summary-card__icon" aria-hidden="true">
+      <mat-icon>{{ icon() }}</mat-icon>
+    </div>
+
+    <div class="summary-card__body">
+      <span>{{ title() }}</span>
+      <strong>{{ value() }}</strong>
+      <p>{{ description() }}</p>
+    </div>
+  </mat-card-content>
+</mat-card>

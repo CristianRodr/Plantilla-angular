@@ -1,0 +1,23 @@
+<mat-sidenav-container class="layout-shell">
+  <mat-sidenav
+    class="layout-sidebar"
+    [mode]="layout.isHandset() ? 'over' : 'side'"
+    [opened]="layout.isHandset() ? layout.menuOpened() : true"
+    [fixedInViewport]="layout.isHandset()"
+    fixedTopGap="0"
+  >
+    <app-sidebar (navigate)="closeMenuAfterNavigation()" />
+  </mat-sidenav>
+
+  <mat-sidenav-content class="layout-content">
+    <app-topbar (toggleMenu)="layout.toggleMenu()" />
+
+    <main class="content-shell">
+      <app-breadcrumb />
+
+      <section class="content-panel">
+        <router-outlet />
+      </section>
+    </main>
+  </mat-sidenav-content>
+</mat-sidenav-container>

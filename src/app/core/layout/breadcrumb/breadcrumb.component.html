@@ -1,0 +1,10 @@
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  @for (item of breadcrumbs(); track item.label; let last = $last) {
+    @if (last) {
+      <span class="breadcrumb__current">{{ item.label }}</span>
+    } @else {
+      <a [routerLink]="item.url">{{ item.label }}</a>
+      <mat-icon aria-hidden="true">chevron_right</mat-icon>
+    }
+  }
+</nav>

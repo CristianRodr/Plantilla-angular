@@ -1,0 +1,14 @@
+<div class="empty-state">
+  <div class="empty-state__icon" aria-hidden="true">
+    <mat-icon>{{ icon() }}</mat-icon>
+  </div>
+
+  <h2>{{ title() }}</h2>
+  <p>{{ description() }}</p>
+
+  @if (actionLabel()) {
+    <button mat-stroked-button type="button" (click)="action.emit()">
+      {{ actionLabel() }}
+    </button>
+  }
+</div>

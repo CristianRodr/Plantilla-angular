@@ -1,0 +1,27 @@
+<mat-card class="activity-card">
+  <mat-card-header>
+    <mat-card-title>Actividad reciente</mat-card-title>
+    <mat-card-subtitle>Eventos administrativos destacados</mat-card-subtitle>
+  </mat-card-header>
+
+  <mat-divider />
+
+  <mat-card-content>
+    @for (activity of activities(); track activity.id) {
+      <article class="activity-item">
+        <div class="activity-item__icon" aria-hidden="true">
+          <mat-icon>timeline</mat-icon>
+        </div>
+
+        <div class="activity-item__content">
+          <div class="activity-item__header">
+            <h3>{{ activity.title }}</h3>
+            <mat-chip>{{ activity.status }}</mat-chip>
+          </div>
+          <p>{{ activity.description }}</p>
+          <time>{{ activity.date | date: 'dd/MM/yyyy, h:mm a' }}</time>
+        </div>
+      </article>
+    }
+  </mat-card-content>
+</mat-card>

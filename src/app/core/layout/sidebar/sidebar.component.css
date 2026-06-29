@@ -1,0 +1,133 @@
+:host {
+  display: block;
+  height: 100%;
+}
+
+.sidebar-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 14px;
+  background: var(--app-surface);
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 66px;
+  padding: 6px 6px 16px;
+  border-bottom: 1px solid var(--app-border);
+}
+
+.brand-mark {
+  display: grid;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  color: #fff;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--app-primary), var(--app-info));
+}
+
+.brand-copy {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.brand-copy strong {
+  overflow: hidden;
+  color: var(--app-text);
+  font-size: 0.98rem;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.brand-copy span {
+  color: var(--app-muted);
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+.sidebar-nav {
+  flex: 1 1 auto;
+  padding-top: 14px;
+  overflow-y: auto;
+}
+
+.section-label {
+  margin: 0 8px 8px;
+  color: var(--app-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.menu-group {
+  margin: 4px 0 10px;
+}
+
+.menu-group__title {
+  display: grid;
+  grid-template-columns: 24px 1fr 20px;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 0 12px;
+  color: var(--app-text-soft);
+  font-weight: 650;
+}
+
+.menu-group__title mat-icon {
+  color: var(--app-muted);
+}
+
+.menu-group__chevron {
+  font-size: 20px;
+}
+
+.menu-group__children {
+  display: grid;
+  gap: 2px;
+  padding-left: 8px;
+}
+
+:host ::ng-deep .mat-mdc-list-item {
+  height: 44px;
+  border-radius: 8px;
+  color: var(--app-text-soft);
+}
+
+:host ::ng-deep .mat-mdc-list-item .mat-icon {
+  color: var(--app-muted);
+}
+
+:host ::ng-deep .mat-mdc-list-item.is-active {
+  color: var(--app-primary);
+  background: var(--app-primary-soft);
+}
+
+:host ::ng-deep .mat-mdc-list-item.is-active .mat-icon {
+  color: var(--app-primary);
+}
+
+.sidebar-footer {
+  display: grid;
+  gap: 4px;
+  padding: 14px 12px 4px;
+  border-top: 1px solid var(--app-border);
+  color: var(--app-muted);
+}
+
+.sidebar-footer span {
+  color: var(--app-text);
+  font-weight: 700;
+}
+
+.sidebar-footer small {
+  font-size: 0.74rem;
+}

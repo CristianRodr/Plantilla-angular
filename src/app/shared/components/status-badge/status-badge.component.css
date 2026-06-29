@@ -1,0 +1,41 @@
+:host {
+  display: inline-flex;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  padding: 0 10px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 750;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.status-badge mat-icon {
+  width: 16px;
+  height: 16px;
+  font-size: 16px;
+}
+
+.status-badge--activo {
+  color: var(--app-success);
+  border-color: rgba(25, 135, 84, 0.18);
+  background: var(--app-success-soft);
+}
+
+.status-badge--inactivo {
+  color: var(--app-danger);
+  border-color: rgba(180, 35, 24, 0.16);
+  background: var(--app-danger-soft);
+}
+
+.status-badge--pendiente {
+  color: var(--app-warning);
+  border-color: rgba(183, 121, 31, 0.18);
+  background: var(--app-warning-soft);
+}

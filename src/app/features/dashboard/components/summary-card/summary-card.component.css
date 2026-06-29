@@ -1,0 +1,70 @@
+:host {
+  display: block;
+}
+
+.summary-card {
+  height: 100%;
+  border: 1px solid var(--app-border);
+  border-radius: 8px;
+  box-shadow: var(--app-shadow-sm);
+}
+
+mat-card-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 18px;
+}
+
+.summary-card__icon {
+  display: grid;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border-radius: 8px;
+}
+
+.summary-card__body {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+span {
+  color: var(--app-muted);
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+strong {
+  color: var(--app-text);
+  font-size: 1.55rem;
+  line-height: 1.1;
+}
+
+p {
+  margin: 0;
+  color: var(--app-text-soft);
+  font-size: 0.85rem;
+}
+
+.summary-card--primary .summary-card__icon {
+  color: var(--app-primary);
+  background: var(--app-primary-soft);
+}
+
+.summary-card--success .summary-card__icon {
+  color: var(--app-success);
+  background: var(--app-success-soft);
+}
+
+.summary-card--warning .summary-card__icon {
+  color: var(--app-warning);
+  background: var(--app-warning-soft);
+}
+
+.summary-card--danger .summary-card__icon {
+  color: var(--app-danger);
+  background: var(--app-danger-soft);
+}

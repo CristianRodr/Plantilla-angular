@@ -1,0 +1,13 @@
+:host {
+  display: block;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 180px;
+  color: var(--app-muted);
+  font-weight: 600;
+}

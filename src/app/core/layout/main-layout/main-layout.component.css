@@ -1,0 +1,40 @@
+:host {
+  display: block;
+  min-height: 100dvh;
+}
+
+.layout-shell {
+  min-height: 100dvh;
+  background: var(--app-bg);
+}
+
+.layout-sidebar {
+  width: var(--app-sidebar-width);
+  border-right: 1px solid var(--app-border);
+  background: var(--app-surface);
+}
+
+.layout-content {
+  min-height: 100dvh;
+  background: var(--app-bg);
+}
+
+.content-shell {
+  width: min(100%, var(--app-page-max));
+  margin: 0 auto;
+  padding: 22px;
+}
+
+.content-panel {
+  min-height: calc(100dvh - var(--app-topbar-height) - 82px);
+}
+
+@media (max-width: 960px) {
+  .layout-sidebar {
+    width: min(86vw, 320px);
+  }
+
+  .content-shell {
+    padding: 16px;
+  }
+}

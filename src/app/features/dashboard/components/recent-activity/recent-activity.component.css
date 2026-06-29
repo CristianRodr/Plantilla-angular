@@ -1,0 +1,71 @@
+:host {
+  display: block;
+}
+
+.activity-card {
+  border: 1px solid var(--app-border);
+  border-radius: 8px;
+  box-shadow: var(--app-shadow-sm);
+}
+
+mat-card-header {
+  padding: 18px 18px 14px;
+}
+
+mat-card-title {
+  color: var(--app-text);
+  font-size: 1rem;
+}
+
+mat-card-subtitle {
+  color: var(--app-muted);
+}
+
+mat-card-content {
+  display: grid;
+  gap: 14px;
+  padding: 18px;
+}
+
+.activity-item {
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  gap: 12px;
+}
+
+.activity-item__icon {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  color: var(--app-primary);
+  border-radius: 8px;
+  background: var(--app-primary-soft);
+}
+
+.activity-item__content {
+  min-width: 0;
+}
+
+.activity-item__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+h3 {
+  margin: 0;
+  color: var(--app-text);
+  font-size: 0.95rem;
+}
+
+p,
+time {
+  color: var(--app-muted);
+  font-size: 0.85rem;
+}
+
+p {
+  margin: 4px 0;
+}

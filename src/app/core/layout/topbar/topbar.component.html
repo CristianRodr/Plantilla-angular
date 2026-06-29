@@ -1,0 +1,45 @@
+<mat-toolbar class="topbar">
+  <button
+    mat-icon-button
+    type="button"
+    aria-label="Abrir menu"
+    matTooltip="Menu"
+    (click)="toggleMenu.emit()"
+  >
+    <mat-icon>menu</mat-icon>
+  </button>
+
+  <div class="topbar-title">
+    <span>{{ appName }}</span>
+  </div>
+
+  <div class="topbar-search" aria-label="Busqueda visual">
+    <mat-icon>search</mat-icon>
+    <span>Buscar modulo, registro...</span>
+  </div>
+
+  <span class="topbar-spacer"></span>
+
+  <button mat-icon-button type="button" matTooltip="Tema">
+    <mat-icon>dark_mode</mat-icon>
+  </button>
+
+  <button mat-icon-button type="button" matTooltip="Notificaciones">
+    <mat-icon matBadge="3" matBadgeColor="warn" matBadgeSize="small">notifications</mat-icon>
+  </button>
+
+  <button mat-icon-button type="button" [matMenuTriggerFor]="userMenu" matTooltip="Usuario">
+    <mat-icon>account_circle</mat-icon>
+  </button>
+
+  <mat-menu #userMenu="matMenu">
+    <button mat-menu-item type="button">
+      <mat-icon>person</mat-icon>
+      <span>Perfil</span>
+    </button>
+    <button mat-menu-item type="button">
+      <mat-icon>settings</mat-icon>
+      <span>Preferencias</span>
+    </button>
+  </mat-menu>
+</mat-toolbar>

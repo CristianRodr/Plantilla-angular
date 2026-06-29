@@ -1,0 +1,34 @@
+:host {
+  display: block;
+  margin-bottom: 18px;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  min-height: 26px;
+  color: var(--app-muted);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.breadcrumb a {
+  color: var(--app-text-soft);
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  color: var(--app-primary);
+}
+
+.breadcrumb mat-icon {
+  width: 18px;
+  height: 18px;
+  margin: 0 4px;
+  font-size: 18px;
+}
+
+.breadcrumb__current {
+  color: var(--app-text);
+  font-weight: 700;
+}

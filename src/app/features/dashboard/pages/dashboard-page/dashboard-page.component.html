@@ -1,0 +1,48 @@
+<app-page-header
+  title="Dashboard"
+  subtitle="Resumen general de actividad institucional"
+  icon="dashboard"
+/>
+
+<section class="summary-grid" aria-label="Indicadores principales">
+  @for (metric of summaryMetrics(); track metric.title) {
+    <app-summary-card
+      [title]="metric.title"
+      [value]="metric.value"
+      [description]="metric.description"
+      [icon]="metric.icon"
+      [tone]="metric.tone"
+    />
+  }
+</section>
+
+<section class="dashboard-grid">
+  <app-recent-activity [activities]="recentActivities()" />
+
+  <article class="panel-card">
+    <div class="panel-card__header">
+      <div>
+        <h2>Estado operativo</h2>
+        <p>Vista compacta para monitoreo administrativo.</p>
+      </div>
+      <span class="panel-card__status">Estable</span>
+    </div>
+
+    <mat-divider />
+
+    <div class="health-list">
+      <div>
+        <span>Disponibilidad</span>
+        <strong>99.8%</strong>
+      </div>
+      <div>
+        <span>Procesos del dia</span>
+        <strong>184</strong>
+      </div>
+      <div>
+        <span>Tiempo promedio</span>
+        <strong>1.4s</strong>
+      </div>
+    </div>
+  </article>
+</section>

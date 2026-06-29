@@ -1,0 +1,57 @@
+:host {
+  display: block;
+  min-height: 100dvh;
+  background: var(--app-bg);
+}
+
+.not-found {
+  display: grid;
+  min-height: 100dvh;
+  place-items: center;
+  padding: 24px;
+}
+
+.not-found__content {
+  display: grid;
+  justify-items: center;
+  width: min(100%, 460px);
+  padding: 34px;
+  border: 1px solid var(--app-border);
+  border-radius: 8px;
+  background: var(--app-surface);
+  box-shadow: var(--app-shadow-md);
+  text-align: center;
+}
+
+.not-found__icon {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 12px;
+  place-items: center;
+  color: var(--app-primary);
+  border-radius: 50%;
+  background: var(--app-primary-soft);
+}
+
+.not-found__code {
+  margin: 0;
+  color: var(--app-muted);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+h1 {
+  margin: 6px 0;
+  color: var(--app-text);
+  font-size: 1.5rem;
+}
+
+p {
+  margin: 0 0 20px;
+  color: var(--app-muted);
+}
+
+a mat-icon {
+  margin-right: 6px;
+}

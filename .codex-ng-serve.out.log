@@ -1,0 +1,38 @@
+
+> plantilla-institucional@0.0.0 start
+> ng serve --host 127.0.0.1 --port 4200
+
+> Building...
+√ Building...
+Initial chunk files | Names                    |  Raw size
+styles.css          | styles                   |   9.93 kB | 
+main.js             | main                     |   3.72 kB | 
+
+                    | Initial total            |  13.64 kB
+
+Lazy chunk files    | Names                    |  Raw size
+chunk-FG3AULQU.js   | usuarios-page-component  |  48.59 kB | 
+chunk-FCD7V6PV.js   | main-layout-component    |  44.13 kB | 
+chunk-BZZXU6KU.js   | dashboard-page-component |  30.76 kB | 
+chunk-FPHJXD6V.js   | -                        |   6.74 kB | 
+chunk-MC2DWBJH.js   | not-found-page-component |   6.34 kB | 
+chunk-TSMMVLC5.js   | administracion-routes    | 413 bytes | 
+chunk-ZVEN5NGP.js   | dashboard-routes         | 311 bytes | 
+chunk-2EIDFONE.js   | errores-routes           | 256 bytes | 
+
+Application bundle generation complete. [2.258 seconds] - 2026-06-29T22:54:36.586Z
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m4200[22m/[39m
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names                 | Raw size
+main.js             | main                  |  3.72 kB | 
+
+Lazy chunk files    | Names                 | Raw size
+chunk-TRFBG636.js   | main-layout-component | 44.16 kB | 
+
+Application bundle generation complete. [0.806 seconds] - 2026-06-29T22:56:31.058Z
+
+Page reload sent to client(s).

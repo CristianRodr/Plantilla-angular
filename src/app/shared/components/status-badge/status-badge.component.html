@@ -1,0 +1,9 @@
+<span
+  class="status-badge"
+  [class.status-badge--activo]="estado() === 'ACTIVO'"
+  [class.status-badge--inactivo]="estado() === 'INACTIVO'"
+  [class.status-badge--pendiente]="estado() === 'PENDIENTE'"
+>
+  <mat-icon aria-hidden="true">{{ icon() }}</mat-icon>
+  {{ estado() | estado }}
+</span>
